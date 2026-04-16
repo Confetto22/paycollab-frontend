@@ -42,19 +42,6 @@ const Hero = () => {
                 >
                   Get Started Now
                 </button>
-                {/* Made in Framer Badge (Mobile Only) */}
-                <div className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-[15%] sm:hidden bg-white px-2.5 py-1.5 rounded-lg shadow-md flex items-center space-x-1.5 text-[10px] font-bold text-gray-800 border border-gray-100 z-20 pointer-events-none">
-                  <svg
-                    className="w-3 h-3 text-black"
-                    viewBox="0 0 14 14"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M0 7L7 0V7L14 14H7L0 7Z" fill="currentColor" />
-                    <path d="M7 0L14 7V14L7 7L0 0Z" fill="currentColor" />
-                  </svg>
-                  <span>Made in Framer</span>
-                </div>
               </div>
             </form>
 
